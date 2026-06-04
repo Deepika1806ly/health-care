@@ -166,36 +166,42 @@ This helps healthcare providers identify patients requiring immediate attention.
 ### 1. Histogram
 
 **Age Distribution**
+<img width="580" height="457" alt="Screenshot 2026-06-04 144959" src="https://github.com/user-attachments/assets/d0a81956-4873-4f0f-ad42-e3746a80bd37" />
 
 * Shows the distribution of patient ages.
 
 ### 2. Bar Chart
 
 **Risk Level Distribution**
+<img width="597" height="481" alt="Screenshot 2026-06-04 152921" src="https://github.com/user-attachments/assets/f9300a5d-c8a3-4fd0-a4f3-b7d13f2c15e9" />
 
 * Displays the count of Low, Medium, and High Risk patients.
 
 ### 3. Pie Chart
 
 **Risk Percentage**
+<img width="557" height="377" alt="Screenshot 2026-06-04 152952" src="https://github.com/user-attachments/assets/99d70baa-4666-463c-909d-5c30ceed6bf5" />
 
 * Shows the percentage of patients in each risk category.
 
 ### 4. Scatter Plot
 
 **Age vs Blood Pressure**
+<img width="625" height="458" alt="Screenshot 2026-06-04 153050" src="https://github.com/user-attachments/assets/17906525-f3b7-4260-8e8f-2e6f6ec78c7a" />
 
 * Analyzes the relationship between age and blood pressure.
 
 ### 5. Box Plot
 
 **Cholesterol Outliers**
+<img width="572" height="452" alt="Screenshot 2026-06-04 153134" src="https://github.com/user-attachments/assets/2d638ba7-03f0-4adf-9225-edfebe705cd5" />
 
 * Identifies extreme cholesterol values.
 
 ### 6. Correlation Heatmap
 
 **Feature Relationships**
+<img width="617" height="532" alt="Screenshot 2026-06-04 153312" src="https://github.com/user-attachments/assets/a8ef4c2d-bb5b-4348-a367-79505bbcadf0" />
 
 * Displays correlations among:
 
